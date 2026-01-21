@@ -1,0 +1,645 @@
+/* CSS Custom properties declaration (also known as CSS varibales) using the ':root'  */
+/* *
+*Inside the curly braes, we're defining CSS custom properties variables) that start with '--'
+These variables can be reused throughout the stylesheet.
+*/
+
+/* 
+*(Hue, Saturation, Lightness)
+
+Hue -> (0 - 360) : The angle on the color wheel (0 - 360)
+0 (or 360) = red
+120 =. green
+240 = Blue
+---------------------------------------------------------
+saturation -> (0% - 100) : How "intense" the color is !.
+0% = Gray(no color)
+100% = Full Vibrant color
+
+---------------------------------------------------------
+Lightness -> 0% -100&) : How much light is added.
+0% = Black
+50% = Normal color
+100% = White
+*/
+
+:root{
+    --red:hsl(7, 99%, 70%);
+    --yellow:hsl(51, 100%, 49%);
+    --dark:hsl(213, 27%, 19%);
+    --gray:hsl(213, 9%, 39%);
+    --grayish:hsl(232, 10%, 55%);
+    --dark-cyan:hsl(167, 40%, 24%);
+    --dark-bluehs:hsl(198, 62%, 26%);
+    --footer-bg:hsl(168, 24%, 41%);
+    --cyan-moderate:hsl(167, 44%, 70%);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Barlow', sans-serif;
+    font-size: 18px;
+    color: var(--grayish);
+    line-height: 1.7;
+}
+
+h1,
+h2,
+h3,
+h4{
+    font-family: 'Fraunces', serif;
+    color: var(--dark);
+    font-weight: 900;
+}
+
+h1{
+    font-size: 3.5rem;
+    letter-spacing: 0.5rem;
+    text-transform: uppercase;
+}
+
+h2{
+
+    font-size: 2.5rem;
+    line-height: 1.2;
+    margin-bottom: 2rem;
+}
+
+h3{
+    font-size: 1.75rem;
+    margin-left: 1.5rem;
+}
+
+p{
+    line-height: 1.7;
+}
+
+/* Hero Section */
+
+.hero{
+    /* *
+    * center - positions the image : Centers the image horizontally and vertically
+    * cover - Controls image sizing : Scales the image to cover the entire element, Maintains
+    aspect ration (no distortion), May crop parts of images of image if aspect ratios don't
+    match.
+    * no-reapt - Prevent tiling, Ensures the image doesn't repeat.
+    */
+    background: url("assests/images/desktop/image-header.jpg") center/cover no-repeat;
+    min-height: 100vh;
+    color: white;
+    display:flex;
+    flex-direction: column;
+}
+
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem 3rem;
+}
+
+.logo{
+    width: 170px;
+    height: auto;
+}
+
+.nav-links{
+    display: flex;
+    gap: 3rem;
+    list-style: none;
+    align-items: center;
+}
+
+.nav a{
+    text-decoration: none;
+    color: white;
+    font-size: 1.125rem;
+    transition: all 0,3 ease;
+}
+
+.nav a:hover{
+    color: rgba(255, 255, 255, 0.7);
+}
+
+
+.nav-links .btn{
+    background: white;
+    color: var(--dark);
+    padding: 0.9rem 1.8rem;
+    border-radius: 28px;
+    font-family: 'fraunces', serif;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    transition: all 0.3s ease;
+    display: inline-flex;  /* prevent full-width stretching */
+    justify-content: center;
+    align-items: center;
+    width: auto;
+
+}
+
+.btn:hover{
+    background: rgba(255, 255, 255, 0.3);
+    color: white;
+}
+
+.hamburger{
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+/* Mobile Menu - hidden by default */
+.mobile-menu{
+    display: none;
+    position: absolute;
+    top: 6.5rem;
+    left: 1.5rem;
+    background: white;
+    padding: 2.5rem;
+    text-align: center;
+    z-index: 100;
+}
+
+/* Triangle decoration at top */
+.mobile-menu::before{
+    content: '';
+    position: absolute;
+    top: -24px;
+    right: 0;
+    width: 0;
+    height: 0;
+    border-left: 24px solid transparent;
+    border-bottom: 24px solid white;
+}
+
+
+
+.mobile-menu ul{
+    list-style: none;
+}
+
+.mobile-menu ul li{
+    margin-bottom: 2rem;
+}
+
+.mobile-menu ul li:last-child{
+    margin-bottom: 0;
+}
+
+.mobile-menu a{
+    text-decoration: none;
+    color: var(--grayish);
+    font-size: 1.25rem;
+}
+
+.btn-mobile{
+    background: var(--yellow);
+    color: var(--dark);
+    padding: 1rem 2rem;
+    border-radius: 30px;
+    font-family: 'fraunces', serif;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    display: inline-block;
+
+
+}
+
+/* /Javascript-Triggered State */
+/* Toggle Visibility */
+.mobile-menu.active{
+    display: block;
+}
+
+
+
+/* Hero Section Content Positioning */
+.hero-content{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 6rem;
+    justify-content: flex-start; /* Align content to top (default, but explicit for clarity) */
+}
+
+/* Hero H1 MUST be white */
+.hero h1{
+    color: #ffff;
+}
+
+.arrow{
+  margin-top: 4rem;
+  animation: bounce 1.5s infinite;
+}
+
+
+/* @Keyframes animation-name 
+    0% {Start} 
+    50% {Middle}
+    100% {End}
+
+*/ 
+
+
+
+@keyframes bounce {
+  0%,
+  100%{
+    transform: translateY(0);
+  }
+
+  50%{
+    transform: translateY(20%);
+  }
+  
+}
+
+
+/* Split Sections - Fixed Layout */
+
+.split{
+  display: flex;
+  /* Makes all flex children equal height */
+  /* Stretches them to match tallest sibling */
+  align-items: stretch;
+  min-height: auto; /* /let content drive height/ */
+}
+
+/* Text container -  50% width centered content*/
+
+/* * Text column Precision */
+/* .txt - 50% Width Test Area */
+.text{
+  flex: 1 1 50%; /* Force. exact 50% width on desktop */
+  padding: 8rem 6rem; /* /balanced padding/ */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* image container */
+
+
+/* Never shrink below your content's natural height */
+.image-container{
+  flex: 1 1 50%; /* /Force exact 50% width on desktop/ */
+  position: relative;
+  overflow: hidden;
+  min-height: 0;  /* Allow container to shrink*/
+}
+
+/* Image fills container edge-to-edge */
+/* Perfect Image Fitting */
+.image-container img{
+  width:100%;
+  height: 100%;
+  object-fit: cover;
+  display: block; /* /Removes inline layout, eliminates baseline alignment issues, no more mysterious gaps!/ */
+  margin: 0;
+  padding: 0;
+}
+
+
+/* Text styling */
+.text h2{
+  margin-bottom: 2rem;
+}
+
+.text p{
+  margin-bottom: 2.5rem;
+  color: var(--grayish);
+}
+
+
+/* learn more link styles */
+.learn{
+  font-family: 'Fraunces', serif;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--dark);
+  font-weight: 900;
+  font-size: 1rem;
+  letter-spacing: 0.1rem;
+  /* It create positioning context for child pseudo-elements */
+  position: relative; /* /Allows:: After to be positioned relative to this element/ */
+  width: fit-content; /* /No extra whitespace, perfect fit too text/ */
+  display: inline-flex; /* /Allow better vertical alignment control/ */
+}
+
+.learn::after{
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: -8px;
+  right: -8px;
+  height: 10px;
+  border-radius: 10px;
+  opacity: 0.3; /* Visual Effects, less distracting than solid underline*/
+
+  /* Places underline behind the text */
+  /* Prevents interface with readability */
+  /* Without this: underline would cover text */
+  z-index: -1;
+  transition: opacity 0.3s ease;
+}
+
+
+.learn:hover::after{
+  opacity: 1;
+}
+
+.learn.yellow::after{
+  background: var(--yellow);
+}
+
+.learn.red::after{
+  background: var(--red);
+}
+
+.reverse .text{
+  padding: 8rem 6rem;
+}
+
+.reverse{
+  flex-direction: row-reverse;
+}
+
+/* Services Section */
+.services{
+  display: flex;
+}
+
+.service{
+  flex: 1; /* /All children grow/shrink equally, each takes equal share of available space/ */
+  min-height: 600px;
+  padding: 3.5rem 2rem 3.5rem 2rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  /* Scales image to fill entire container */
+  background-size: cover;
+  /* Centers the image (optimal focal point) */
+  background-position: center;
+}
+
+
+.service h3{
+  margin-bottom: 1.75rem;
+}
+
+.service p{
+  max-width: 340px;
+  margin: 0 auto;
+  line-height: 1.7;
+  font-size: 1rem;
+}
+
+.graphic{
+  background-image: url(assets/images/image-graphic-design.jpg);
+  color: var(--dark-cyan);
+}
+
+.graphic h3{
+  color: var(--dark-cyan);
+}
+
+.photography{
+  background-image: url(assets/images/image-photography.jpg);
+  color: var(--dark-blue);
+}
+
+.photography h3{
+  color: var(--dark-blue);
+}
+
+/* Testimonials */
+.testimonials{
+  padding: 10rem 2rem 10rem;
+  text-align: center;
+}
+
+
+.testimonials h2{
+  text-transform: uppercase;
+  letter-spacing: 0.3rem;
+  color: var(--grayish);
+  font-size: 1.25rem;
+  font-weight: 900;
+  margin-bottom: 5rem;
+}
+
+
+
+.testimonials-grid{
+  display: flex;
+  gap: 5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+
+.testimonials-grid article{
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.testimonials-grid article img{
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  margin-bottom: 3.5rem;
+}
+
+.testimonials-grid article p{
+ margin-bottom: 4rem;
+ line-height: 1.8;
+ color: var(--dark);
+ font-size: 1.125rem;
+}
+
+.testimonials-grid article h4{
+    font-size: 1.125rem;
+    margin-bottom: 0.75rem;
+}
+
+.testimonials-grid article span{
+    font-size: 0.875rem;
+    color: var(--grayish);
+}
+
+.gallery{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.gallery img{
+  width: 25%; /* /4 columns on desktop/ */
+  height: 300px; /* /fixed height for uniformity/ */
+  object-fit: cover; /* /fill without distortion keeping the image sharp/ */
+  display: block;
+}
+ 
+/* Footer */
+.footer {
+  background: var(--footer-bg);
+  text-align: center;
+  padding: 4rem 2rem;
+}
+
+/* This is substring attribute selector. It target any image inside the footer whose alt text
+contains the word "logo" (e.g, alt="Company logo" or alt="Brand Logo white"). It is a robust way 
+to target the logo without needing a specific class name*/
+
+.footer img[alt*="logo"]{
+  width: 170px;
+  height: auto;
+  margin-bottom: 2.5rem;
+  /* It must be arranged in the exact order if you want to use it */
+  /* If you change the order of the filter, the final color will be completely different or simply broken (usally ending up black or white */
+  filter: brightness(0) saturate(100%) invert(37%) sepia(18%) saturate(100%) hue-rotate(118deg) brightness(93%) contrast(88%);
+}
+
+
+.footer ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 3.5rem;
+  margin-bottom: 5rem;
+}
+
+
+.footer ul a{
+  text-decoration: none;
+  color: var(--dark-cyan);
+  font-size: 1.125rem;
+  transition: color 0.3s ease;
+}
+
+footer ul a:hover{
+  color: white;
+}
+
+.socials{
+  display: flex;
+  justify-content: center;
+  gap: 1.75rem;
+}
+
+
+.socials img{
+  cursor: pointer;
+  transition: filter 03s ease;
+}
+
+.social img:hover{
+  filter: brightness(0) saturate(100%) invert(100%);
+}
+
+/* Mobile Styles */
+@media (max-width:768px){
+  h1{font-size: 2.5rem;
+    letter-spacing: 0.4rem;
+  }
+
+  h2{
+    font-size: 2rem;
+  }
+
+  .nav{
+    padding: 2rem 1.5rem;
+  }
+
+  .logo{
+    width: 124px;
+  }
+
+  .nav-links{
+    display: none;
+  }
+
+  .hamburger{
+    display: block;
+  }
+
+  .hero{
+    background-image: url(assests/images/mobile/image-header.jpg);
+  }
+
+  .hero-content{
+    padding-top: 4rem;
+  }
+
+  .arrow{
+    margin-top: 2.5rem;
+  }
+
+/* Mobile Stake vertically */
+.split,
+.reverse{
+  flex-direction: column;
+}
+
+/* Image container takes full width fixed height */
+.image-container{
+  width: 100%;
+  height: 300px; /* /Consistent height for mobile image/ */
+  flex: none; /* Override desktop flex */
+}
+
+/* Text takes full width on mobile */
+.text{
+  width: 100%;
+  flex: none;
+  padding: 3rem 1.5rem;
+  text-align: center;
+}
+
+.services{
+  flex-direction: column;
+}
+
+.service{
+  min-height: 600px;
+}
+
+.testimonials{
+  padding: 4rem 1.5rem;
+}
+
+.testimonials h2{
+  margin-bottom: 4rem;
+  font-size: 1rem;
+}
+
+.testimonials-grid{
+  flex-direction: column;
+  gap: 4rem;
+}
+
+/* Mobile gallery: 2x2 grid */
+.gallery img{
+  width: 50%;
+  height: 250%;
+}
+
+.footer ul{
+  gap: 3rem;
+  margin-bottom: 3rem;
+}
+
+
+
+
+}

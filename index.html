@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <!-- SEO -->
+     <title>Sunnyside | Creative Agency</title>
+     <meta name="description"
+           content="Sunnyside is a full-service creative agency helping brands grow through impactful design and photography">
+    <meta name="Keywords" content="Creative Agency, Branding, Graphics Design, photography">
+    <meta name="author" content="Sunnyside Agency">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Favicon -->
+     <link rel="icon" href="assests/favicons/favicon-32x32.png">
+
+     <!-- Preload Hero Image for LCP -->
+      <link rel="Preload" as="image" href="assests/images/desktop/image-header.jpg" media="(min-width: 769px)">
+      <link rel="Preload" as="image" href="assests/images/mobile/image-header.jpg" media="(max-width:768px)">
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@600&family=Fraunces:wght@700;900&display=swap" rel="stylesheet">
+
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="hero">
+       <nav class="nav container">
+          <img src="assests/icon/logo.svg" alt="sunnyside logo" class="logo" width="124" height="24" >
+          <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#Projets">Projects</a></li>
+            <li><a href="#Contact" class="btn">Contact</a></li>
+          </ul>
+
+          <button class="hamburger">
+               <img src="assests/icon/icon-hamburger.svg" alt="" width="24"
+                    height="18">
+          </button>
+       </nav>
+
+       <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobile-menu ">
+            <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#Projets">Projects</a></li>
+            <li><a href="#Contact" class="btn-mobile">Contact</a></li>
+          </ul>
+                </div>
+
+       <div class="hero-content">
+          <h1>We are creatives</h1>
+          <img src="assests/icon/icon-arrow-down.svg" alt="" class="arrow"
+             width="36" height="114">
+       </div>
+    </header>
+
+    <main>
+        <section class="split">
+            <artiicle class="text">
+                <h2>Transform your brand</h2>
+                <p>We are a full-service creative agency specializing in
+                helping brands grow fast. Engage your. clients through
+                compelling visuals that do most pf the marketing. for you.</p>
+                <a href="#" class="learn Yellow">Laern More</a> 
+            </artiicle>
+            <div class="image container">
+                <picture>
+                    <source media="(max-width: 768px)" srcset="assests/images/\
+                       mobile/image-transform.jpg">
+                    <img src="assests/images/desktop/image-transform.jpg"
+                    alt="Transform your brand" loading="lazy"
+                    decoding="async" width="720" height="600">  
+                    <!--! Loading Lazy, will only load images when users scroll close to the images, it useful for heavy website decoding Async tell the browser to decode the image in the background so the website does not freeze, while the image is loading it best to use the SRC & SRCSET for the website to ve responsive -->
+                </picture>
+            </div>
+        </section>
+
+        <!-- Stand Out -->
+         <section class="split reverse">
+            <article class="text">
+                <h2>Stand out to the right audience</h2>
+                <p>Using a collaborative formula of designers, researchers, and photographers.</p>
+                <a href="#" class="Learn red">Laern More</a>
+            </article>
+            <div class="Iamge container">
+                <picture>
+                     <source media="(max-width: 768px)" srcset="assests/images/mobile/images-stand-out.jpg">
+                    <img src="assests/images/desktop/image-stand-out.jpg"
+                    alt="Stand out to the right audience" loading="lazy"
+                    decoding="async" width="720" height="600">  
+                </picture>
+            </div>
+         </section>
+
+         <section class="Services">
+            <article class="service. graphic">
+                <h3> Graphic Design</h3>
+                <p>Great design makes you memorable.</p>
+            </article>
+            <article class="service photography">
+                <h3>Graphic Design</h3>
+                <p>Increase credibility with stunning photography.</p>
+            </article>
+         </section>
+
+         <!-- Testimonials -->
+          <section class="Testimonials">
+            <h2>Client Testimonials</h2>
+            <div class="testimonials-grid">
+                <article>
+                    <img src="assests/images/image-emily.jpg" alt="Emilly R." width="72">
+                    <p>We put our trust in sunnyside and they delivered.</p>
+                    <h4>Emily R.</h4>
+                    <span>marketting Director</span>
+                </article>
+
+                <article>
+                    <img src="assests/images/image-thomas.jpg" alt="Thomas S."
+                         loading="lazy" decoding="async" width="72" height="72">
+                         <p>Enthusiam coupled with keen interest.</p>
+                         <h4>Thomas S.</h4>
+                         <span>Chief Operating Officer</span>
+                 </article>
+                 <article>
+                    <img src="assests/images/image-jennie.jpg" alt="Jennie F."
+                    loading="lazy" decoding="async" width="72" height="72">
+                    <p>Incredible end result!.</p>
+                    <h4>Jennie F.</h4>
+                    <span> Business Owner</span>       
+                 </article>
+            </div>
+          </section>
+
+          <!-- Gallery -->
+           <section class="Gallery">
+                 <img src="assests/images/desktop/image-gallery-milkbottles.jpg"
+                 alt="Milk bottles" loading="lazy" decoding="async"
+                 width="360" height="447">
+                 <img src="assests/images/desktop/image-gallery-orange.jpg"
+                 alt="Milk bottles" loading="lazy" decoding="async"
+                 width="360" height="447">
+                 <img src="assests/images/desktop/image-gallery-cone.jpg"
+                 alt="Milk bottles" loading="lazy" decoding="async"
+                 width="360" height="447">
+                 <img src="assests/images/desktop/image-gallery-sugarcubes.jpg"
+                 alt="Milk bottles" loading="lazy" decoding="async"
+                 width="360" height="447">
+           </section>
+    </main>                                                                                        
+
+    <footer class="footer">
+        <!-- footer is the last side of a website-->
+         <img src="assests/icon/logo.svg" alt="sunnyside Logo" width="124"
+              height="24">
+         <ul>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Projects</a></li>
+         </ul>
+         <div class="socials">
+            <img src="assests/icon/icon-facebook.svg" alt="Facebook"
+            width="20" height="20" loading="lazy" decoding="async">
+            <img src="assests/icon/icon-instagram.svg" alt="Instagram"
+            width="20" height="20" loading="lazy" decoding="async">
+            <img src="assests/icon/icon-twitter.svg" alt="Twitter"
+            width="20" height="20" loading="lazy" decoding="async">
+            <img src="assests/icon/icon-pinterest.svg" alt="Pintrest"
+            width="20" height="20" loading="lazy" decoding="async">
+         </div>  
+    </footer>
+<!-- Mobile Menu. Toggle Script -->
+ <script>
+    const menuBtn = document.getElementById('mobile-menu--btn');
+    console.log(menuBtn)
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    // Event: Listnen for a click specifically on the button.
+    mobileMenu.addEventListener('click', ()=> {
+       mobileMenu.classList.toggle('active');
+ })
+
+    // close menu when clicking outside
+    // *This block prevents the menu from staying stuck open is user clicks the main content area.
+    document.addEventListener('click', (e) => {
+        if(!menuBtn.contains(e.target) && !mobileMenu.contains(e.target)){
+            mobileMenu.classList.remove('active');
+        }
+   })
+ </script>
+</body>
+</html>
